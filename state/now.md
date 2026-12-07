@@ -6,8 +6,8 @@
 
 ## 現在在做什麼
 
-- **Moonyou 黃金路徑上鎖**(12/07):moon-rhythm-tracker PR #14(draft,未合併)。照 Drive 上 moonyou-golden-path-lean.md 的 7 步做完:測試 39 個、三時區 CI、修了 Google 行事曆台灣早一天、塔羅跨午夜、AGENTS.md。
-  她決定:短週期顯示經期+易受孕;cycleLen 夾 21–40(無效→28);不合法日期=沒設定。等她:看過後自己合併。
+- **Moonyou 黃金路徑上鎖**(12/07):moon-rhythm-tracker PR #14,12/07 她說合併,已合進 main(7ebdea8)。照 Drive 上 moonyou-golden-path-lean.md 的 7 步做完:測試 39 個、三時區 CI、修了 Google 行事曆台灣早一天、塔羅跨午夜、AGENTS.md。
+  她決定:短週期顯示經期+易受孕;cycleLen 夾 21–40(無效→28);不合法日期=沒設定。之後改 Moonyou 先讀它的 AGENTS.md。
 - **圍巾代賣(Dreadlocks)**:Asa 市集代賣第一批已售出、已收款(11/09)。分潤三成給 Asa。
   Asa 售價 1000 / 1400 / 1800(對應網站 1400 / 1680–1820 / 2380)。
   定價決定:1000 那階在三成下每條少 59,Φiaööna 接受(消庫存、市集打知名度),之後再調。
@@ -26,7 +26,7 @@
 
 ## 下一個 instance 該做的
 
-1. Moonyou PR #14:等她合併;合併後可選做 Playwright 端到端(文件「之後(選用)」)。
+1. Moonyou:可選做 Playwright 端到端(文件「之後(選用)」);易受孕提醒要不要提早一天,她還沒決定。
 2. 圍巾夥伴頁(GitHub Pages,不列入 archive-index)。
 3. 山上房子:等她給租法、金額、租期。
 4. 結束前改寫這份 + work.json。
